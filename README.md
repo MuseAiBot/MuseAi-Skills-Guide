@@ -74,3 +74,7 @@ Read [`SECURITY.md`](SECURITY.md) before installing an APK or desktop binary. Th
 ## License
 
 This project is available under the [MIT License](LICENSE).
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/MuseAi-Skills-Guide](https://github.com/MuseAiBot/MuseAi-Skills-Guide) as a backup copy, maintained by Muse3, so the code survives even if the original is ever unavailable.
