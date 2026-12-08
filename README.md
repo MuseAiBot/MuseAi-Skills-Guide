@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Skills-Guide&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Skills-Guide banner" />
 # MuseAi-Skills-Guide
 > (Public version) Muse-by-Meta usage audit companion - understand what Muse does during a multi-step task, without pretending to have telemetry you cannot access.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -19,6 +18,14 @@
 # FedPromptly × Muse by Meta (Promo Code: MG47DO https://muse.ai/join)
 
 FedPromptly Muse Audit is an offline-first usage-audit companion for Muse-by-Meta workflows. It provides a responsive static guide plus a device-local ledger for recording evidence, sent/received bytes, value status, and outcomes. It does **not** claim private Muse telemetry or provide a Meta account integration.
+
+## Diagrams
+
+![Four surfaces, one canonical site](images/four-surfaces-one-site.png)
+
+![The six audit principles](images/audit-principles.png)
+
+![What this is — and what it honestly is not](images/what-it-is-and-isnt.png)
 
 <img width="641" height="347" alt="Screenshot 2026-10-01 171957" src="https://github.com/user-attachments/assets/426b7398-ff30-4371-bef4-6fcb529f5e0b" />
 
