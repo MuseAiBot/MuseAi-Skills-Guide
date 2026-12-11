@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Skills-Guide
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "(Public version) Muse-by-Meta usage audit companion - understand what Muse does during a multi-step task, without pretending to have telemetry you cannot access."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Skills-Guide"
+url: "https://museaibot.github.io/MuseAi-Skills-Guide/"
+license: MIT
+keywords:
+  - skills
+  - guide
+  - muse-ai
+  - museaibot
