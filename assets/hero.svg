@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect width="1280" height="640" fill="#0A0E1A"/>
+<rect x="40" y="40" width="1200" height="560" rx="24" fill="#141a2e" stroke="#6d5efc" stroke-width="3"/>
+<text x="80" y="180" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#6d5efc">Skills Guide</text>
+<text x="80" y="250" font-family="Arial, sans-serif" font-size="32" fill="#e8e8e8">(Public version) Muse-by-Meta usage audit companion - understand what Muse does during a m</text>
+<text x="80" y="320" font-family="Arial, sans-serif" font-size="30" fill="#00e5ff">A Muse AI project</text>
+<text x="80" y="520" font-family="Arial, sans-serif" font-size="26" fill="#8888a0">MuseAiBot / MuseAi-Skills-Guide  |  museaibot.github.io/MuseAi-Skills-Guide/</text>
+</svg>
