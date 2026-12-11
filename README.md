@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Skills-Guide
+
+![Skills Guide](assets/hero.svg)
 > (Public version) Muse-by-Meta usage audit companion - understand what Muse does during a multi-step task, without pretending to have telemetry you cannot access.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
